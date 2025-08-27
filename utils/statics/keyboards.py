@@ -1,0 +1,7 @@
+Manzil = "🔍 Manzil"
+Kurslar = "🏫 Kurslar"
+Biz_haqimizda = "💁🏻 Biz_haqimizda"
+Tlifon_raqam = "📲 Tlifon_raqam"
+MY_CONTACT = "☎️ MY_CONTACT"
+MY_LOCATION = "📍 MY_LOCATION"
+FAQ = "🤔Eng ko'p so'raladigan savolarga javob"
